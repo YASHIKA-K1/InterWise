@@ -1,0 +1,118 @@
+
+body {
+  font-family: 'Inter', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+  background: linear-gradient(135deg, #232526 0%, #414345 100%);
+  min-height: 100vh;
+  margin: 0;
+  color: #fff;
+  transition: background 0.3s, color 0.3s;
+}
+
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  background: #232526;
+}
+::-webkit-scrollbar-thumb {
+  background: #444;
+  border-radius: 4px;
+}
+
+
+.MuiPaper-root {
+  background: rgba(30, 30, 30, 0.97) !important;
+  color: #fff !important;
+  transition: background 0.3s, color 0.3s;
+}
+
+.MuiDrawer-paper {
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15) !important;
+  border-right: 1px solid #333 !important;
+  background: #23272f !important;
+  color: #fff !important;
+  transition: background 0.3s, color 0.3s, width 0.3s;
+}
+
+@media (max-width: 900px) {
+  .MuiDrawer-paper {
+    width: 80vw !important;
+    min-width: 180px;
+    max-width: 320px;
+  }
+}
+
+.MuiListItem-root {
+  border-radius: 8px;
+  margin: 0 8px;
+  transition: background 0.2s;
+}
+.MuiListItem-root:hover {
+  background: rgba(255,255,255,0.08);
+}
+
+.MuiSwitch-root {
+  margin-left: 8px;
+}
+
+/* Sidebar overlay for mobile */
+.sidebar-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0,0,0,0.3);
+  z-index: 1199;
+  display: none;
+}
+@media (max-width: 900px) {
+  .sidebar-overlay.open {
+    display: block;
+  }
+}
+
+.MuiTableCell-root {
+  color: #fff !important;
+}
+
+.MuiTypography-root {
+  color: #fff;
+}
